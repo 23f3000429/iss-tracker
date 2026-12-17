@@ -187,3 +187,4 @@
 {"message": "success", "timestamp": 1797328113, "iss_position": {"longitude": "37.2051", "latitude": "33.8446"}}
 {"timestamp": 1797399846, "iss_position": {"latitude": "51.1390", "longitude": "45.9805"}, "message": "success"}
 {"iss_position": {"latitude": "23.5091", "longitude": "94.3056"}, "timestamp": 1797454458, "message": "success"}
+{"message": "success", "iss_position": {"latitude": "-28.4913", "longitude": "-38.9159"}, "timestamp": 1797529661}
